@@ -44,3 +44,9 @@ The roadmap for the first beta is:
 
 - Completely functioning back-end code.
 - A simple client interface that allows publish and subscribe.
+
+### Timeframe
+
+As of writing, I am currently a Australian University student. So my ability to work on this project is pretty limited to my holidays and any time I can set aside to work on this. In relation to this year, 2017, December I'll be working on bringing an actor model to Rust so that this project can move forward. carlleche has already put some work into a actor model called kabuki. I've offered to help him get both the framework and the scheduler working, so hopefully that will be coming soon.
+
+I don't expect this to be ready until early to mid 2018.
